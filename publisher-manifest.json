@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9c880d2a8aa3adfc31fa6e98",
+  "owner": "kutxvvg3w",
+  "repo": "page-9429a9d36351ccf556131a0e",
+  "title": "Micro",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9429a9d36351ccf556131a0e",
+      "a": "Micro",
+      "b": "机场官网线路发布页",
+      "entity": "Micro",
+      "brand": "Micro",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6f54d73047534373f57574b7c376a9434afa37d08bfe115461173238673cb775",
+      "content": {
+        "primary_entity": "Micro",
+        "keyword1": "Micro",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，把设备数量、月流量和订阅周期放在一起比较，就能在几个档位之间选到合适的一档。Micro 的基础版、旗舰版与团队版分别覆盖轻量个人、多设备家庭和小型团队场景，月付价格从 ¥15 到 ¥85，按年付会得到更低的折算成本。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择合适档位",
+          "AI_HERO_INTRO": "Micro 提供基础版、旗舰版和团队版三档订阅，月付价格分别为 ¥15、¥35 和 ¥85。每一档在每月流量、可同时在线设备数以及流媒体解锁范围上有所区分，便于按自己的使用场景挑选。",
+          "AI_VISUAL_TITLE": "Micro 加速器套餐概览",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "设备数从 3 台到 20 台可选",
+          "AI_HIGHLIGHT_3": "按年付折算月费更省",
+          "AI_FEATURES_TITLE": "套餐与选择要点",
+          "AI_FEATURES_INTRO": "从流量、设备和线路三个维度快速理解各档差异。",
+          "AI_FEATURE_TITLE_1": "流量档位",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台同时在线。",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付折算更划算，可按使用时长决定。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统有各自适配的订阅客户端，选择与设备匹配的一种接入方式。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；按年付分别为 ¥150、¥350 和 ¥850。旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版提供 VIP 专属高带宽节点并支持企业定制路由。",
+          "AI_GUIDE_TITLE": "配置订阅的步骤",
+          "AI_GUIDE_INTRO": "先确认套餐，再检查设备适配，最后依客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "对照流量、设备数和价格，从三档中选出适合自己的一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "核对自己的操作系统和设备数量，确保所选档位支持同时在线。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依所用客户端的文档说明导入订阅信息，完成接入配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Micro 三档套餐分别适合哪些人？",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 2 台设备的轻量使用；旗舰版适合多设备且需要流媒体与游戏加速的用户；团队版适合同时在线设备较多、需要专属节点的团队。",
+          "AI_FAQ_QUESTION_2": "一台订阅可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。按日常需要同时在线的设备数量选择档位即可。",
+          "AI_FAQ_QUESTION_3": "按年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按月结算，灵活但单价较高；按年付分别为 ¥150、¥350 和 ¥850，折算到每月成本更低，适合长期稳定使用。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_4": "先在设备上安装匹配的客户端，然后依客户端文档中的步骤导入订阅信息。导入时确认客户端版本与系统相符，避免配置错误。",
+          "AI_FAQ_QUESTION_5": "流量用完或需要更多设备怎么办？",
+          "AI_FAQ_ANSWER_5": "如果当前档位流量或设备数不够，可以升级到更高一档。旗舰版和团队版在流量、设备数和线路优化上都有提升，适合需求增长后调整。",
+          "AI_CLOSING_TITLE": "选好档位即可开始",
+          "AI_CLOSING_TEXT": "对照设备数量和月流量，从三档中选一档并完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qnlftds.cn",
+    "host": "qnlftds.cn"
+  },
+  "file_hashes": {
+    "index.html": "93ec933849bcd09d6b3cd7e508f03349f834b49239d365648b69437f3d9506b3",
+    "sitemap.xml": "6b389dbe2381dc6a5af73a2e57ffd737254ef2635fd6d7b15de4b2aca1fef8a8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "da1c8adda7da7f7649054edfcd43d2e1f3a9ebc602e1fb340ada18499ab30060",
+    "robots.txt": "f25b0171a87395100b200f9ee5eacf276138c31d9da1d4ed640729f3d27d3a6d",
+    "1734dacb8606b7114ce4a1f41d9e25b5.txt": "8ca4ef608483f4202c77480d9c9f84d24dd9574c87c5f8ae8e6d622071367213"
+  },
+  "revision": "7d6eff807dd358340efbdccff8d83ac2f78770cba30b6866fd75c2f68cd76be5"
+}
